@@ -1,0 +1,1 @@
+A high-level description of different modules and their functionality is available in PDF format: [Docs/Thesis Excerpt/wrftools.pdf](https://github.com/aerler/WRF-Tools/blob/master/Docs/Thesis%20Excerpt/wrftools.pdf)
